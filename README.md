@@ -53,11 +53,13 @@ This engine connects cleaned telemetry and subscription data to forward-looking 
 
 ### 1. Revenue Diagnostics | Built in Tableau
 Tracks historical ARR by plan tier alongside unbilled API overages, flags low-utilization shelfware accounts, and compares 2027 scenario trajectories.
-![Tableau Revenue Diagnostics Dashboard](screenshots/tableau-dashboard.png)
+
+![Tableau Revenue Diagnostics Dashboard](./screenshots/tableau-dashboard.png)
 
 ### 2. 2027 Scenario Planning | Built in Power BI
 Executive planning view featuring monthly KPI cards, interactive slicers, and segment-level upside across `Mid-Market`, `Enterprise`, and `SMB`.
-![Power BI Scenario Planning Dashboard](screenshots/powerbi-dashboard.png)
+
+![Power BI Scenario Planning Dashboard](./screenshots/powerbi-dashboard.png)
 
 
 ---
